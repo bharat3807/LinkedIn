@@ -1,64 +1,64 @@
 import mongoose from "mongoose";
  const userSchema=new mongoose.Schema({
 firstName:{
-    type:string,
+    type:String,
     required:true
 },
 lastName:{
-    type:string,
+    type:String,
     required:true
 },
 userName:{
-    type:string,
+    type:String,
     required:true,
     unique:true
 },
 email:{
-    type:string,
+    type:String,
     required:true,
     unique:true
 },
 password:{
-    type:string,
+    type:String,
     required:true
 },
 profileImage:{
-    type:string,
+    type:String,
     default:""
 },
 coverImage:{
-    type:string,
+    type:String,
      default:""
 },
 headline:{
-    type:string,
+    type:String,
      default:""
 },
-skills:[{type:string}],
+skills:[{type:String}],
 education:[{
-    college:{type:string},
-    degree:{type:string},
-    fieldofstring:{type:string}
+    college:{type:String},
+    degree:{type:String},
+    fieldofstring:{type:String}
 }],
 location:{
-    type:string
+    type:String
 },
 gender:{
-    type:string,
+    type:String,
     enum:["male","female","other"]
 },
 expirence:[
     {
-        tittle:{type:string},
-        company:{type:string},
-        description:{type:string},
+        tittle:{type:String},
+        company:{type:String},
+        description:{type:String},
     }
 ],
 connection:[
     {type:mongoose.Schema.Types.ObjectId,
-        ref:User
+        ref:"User"
     }
-]
+],
 
 
 
